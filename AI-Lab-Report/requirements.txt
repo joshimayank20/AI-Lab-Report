@@ -1,0 +1,4 @@
+# No external dependencies are required.
+# All programs use only the Python 3 standard library
+# (itertools, heapq, math, random, re).
+# Tested with Python 3.8 or newer.
